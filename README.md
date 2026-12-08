@@ -13,6 +13,10 @@ This is the device-specific **contribution workspace**, not a firmware download.
 | Image definition | [omnipha/images](https://github.com/omnipha/images/tree/main/devices/nothing-asteroids) (may not exist yet) |
 | All phones | [ports/DEVICES.md](https://github.com/omnipha/ports/blob/main/DEVICES.md) |
 
+## Mobile interface
+
+The target sources are [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (Wayland compositor) and [rudder](https://github.com/omnipha/rudder) (on-screen keyboard). Statements about Phosh or Phoc elsewhere in this repository describe software that was tested; they do not mean these Omnipha forks are packaged or installed.
+
 ## Where to help on this phone
 
 [The full-port mission](https://github.com/omnipha/ports/issues/3) tracks
