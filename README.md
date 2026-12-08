@@ -11,6 +11,7 @@ This is the device-specific **contribution workspace**, not a firmware download.
 | Kernel policy | [omnipha/linux-sm7635](https://github.com/omnipha/linux-sm7635) (`AGENTS.md`) |
 | Packages | [ports/devices/nothing-asteroids](https://github.com/omnipha/ports/tree/main/devices/nothing-asteroids) |
 | Image definition | [omnipha/images](https://github.com/omnipha/images/tree/main/devices/nothing-asteroids) (may not exist yet) |
+| UI sources (target, not tested here) | [deck](https://github.com/omnipha/deck) (shell, Phosh fork), [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc fork), [rudder](https://github.com/omnipha/rudder) (on-screen keyboard, Stevia fork) |
 | All phones | [ports/DEVICES.md](https://github.com/omnipha/ports/blob/main/DEVICES.md) |
 
 ## Mobile interface
@@ -55,7 +56,7 @@ identifying logs or private keys.
 
 1. Find an existing issue here (if this repo is new, see linked bring-up work in `ports`) before filing another. Check the device variant and the canonical component status; `untested` is not `broken`.
 2. On hardware already running a known test setup, report the exact image/kernel identity, variant, date, redacted logs, expected versus observed outcome, and a safe way to reproduce it. Do not distribute stock dumps, proprietary firmware, keys, or device identifiers. Physical writes require the operator's explicit authorization and verified rollback.
-3. Link your issue or PR to the implementation repo: shared kernel work follows [omnipha/linux-sm7635](https://github.com/omnipha/linux-sm7635)'s source policy; device packages go to [ports](https://github.com/omnipha/ports); image build work goes to [images](https://github.com/omnipha/images). Leave a reverse link here.
+3. Link your issue or PR to the implementation repo: shared kernel work follows [omnipha/linux-sm7635](https://github.com/omnipha/linux-sm7635)'s source policy; device packages go to [ports](https://github.com/omnipha/ports); image build work goes to [images](https://github.com/omnipha/images); shell, compositor and keyboard source goes to [deck](https://github.com/omnipha/deck), [keel](https://github.com/omnipha/keel) and [rudder](https://github.com/omnipha/rudder). Those three are the target UI sources (forks of Phosh, Phoc and Stevia) and have not been tested on this device; a Phosh/Phoc observation is not a deck/keel result. Leave a reverse link here.
 4. After the implementation and public hardware evidence land, open a **separate linked ports PR** updating `devices/nothing-asteroids/device.yaml` and `status_evidence`. A PR cannot span repositories. Run the ports index and tests; do not claim a measured boot from CI alone. The release owner and tester review the published artifact and rollback before a status becomes `testing` or `official`.
 
 ## Ownership and retirement

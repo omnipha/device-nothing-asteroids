@@ -5,7 +5,7 @@ body:
   - type: textarea
     attributes:
       label: Result
-      description: Give variant, test date, pinned image/kernel identity, exact expected/observed result and redacted diagnostic logs. No secrets, identifiers or host addresses. An untested component is not broken.
+      description: Give variant, test date, pinned image/kernel identity, exact expected/observed result and redacted diagnostic logs. For UI, name the packages that ran; Phosh/Phoc observations are upstream software, not Omnipha deck (shell), keel (compositor) or rudder (keyboard), which are untested here. No secrets, identifiers or host addresses. An untested component is not broken.
     validations:
       required: true
   - type: input
