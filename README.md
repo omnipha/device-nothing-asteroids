@@ -14,6 +14,15 @@ This is the device-specific **contribution workspace**, not a firmware download.
 | UI sources (target, not tested here) | [deck](https://github.com/omnipha/deck) (shell, Phosh fork), [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc fork), [rudder](https://github.com/omnipha/rudder) (on-screen keyboard, Stevia fork) |
 | All phones | [ports/DEVICES.md](https://github.com/omnipha/ports/blob/main/DEVICES.md) |
 
+## Target userspace
+
+Since 2026-12-08, Debian is the target userspace. APKBUILD, Alpine and
+postmarketOS are the old packaging path. Existing recipes in `ports` are
+historical references, not finished Debian packages or installable images.
+Keep earlier measurements attributed to the userspace actually tested; they
+are not Debian results merely because the target changed. Device status and
+release claims remain those of the canonical record.
+
 ## Mobile interface
 
 The target sources are [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (Wayland compositor) and [rudder](https://github.com/omnipha/rudder) (on-screen keyboard). Statements about Phosh or Phoc elsewhere in this repository describe software that was tested; they do not mean these Omnipha forks are packaged or installed.
